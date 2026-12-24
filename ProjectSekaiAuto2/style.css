@@ -1,0 +1,184 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 25px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #101321;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: 100%;
+  max-width: 420px;
+  padding: 25px;
+  background: #1b2032;
+  border: 1px solid #343c59;
+  border-radius: 22px;
+  box-shadow: 0 15px 45px #0006;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.logo {
+  width: 52px;
+  height: 52px;
+  margin: auto;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #62c9ff, #a78bfa);
+  border-radius: 15px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 23px;
+  margin-bottom: 5px;
+}
+
+header p {
+  color: #8993b5;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.panel, .settings {
+  background: #252b40;
+  border-radius: 15px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.status-row, .progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+#status {
+  color: #65e6ad;
+}
+
+.progress-info {
+  color: #aab2cc;
+  margin-top: 20px;
+}
+
+.progress {
+  height: 9px;
+  background: #111626;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #62c9ff, #a78bfa);
+  transition: width 0.2s;
+}
+
+.count {
+  text-align: center;
+  padding: 20px 0 5px;
+}
+
+.count span {
+  display: block;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.count small {
+  color: #8993b5;
+  letter-spacing: 3px;
+}
+
+h2 {
+  font-size: 15px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 15px 0 8px;
+  font-size: 13px;
+  color: #c4cbe0;
+}
+
+select, input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #414b6c;
+  border-radius: 10px;
+  background: #171c2c;
+  color: white;
+  font-size: 16px;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 11px;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.buttons button {
+  flex: 1;
+}
+
+#start {
+  background: #55dca8;
+  color: #10251e;
+}
+
+#stop {
+  background: #ed6379;
+  color: white;
+}
+
+button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.reset {
+  width: 100%;
+  margin-top: 12px;
+  background: #343b54;
+  color: white;
+}
+
+.notice {
+  text-align: center;
+  color: #8993b5;
+  font-size: 11px;
+  line-height: 1.8;
+  margin-top: 23px;
+}
+
+@media (max-width: 380px) {
+  .app {
+    padding: 18px;
+  }
+}

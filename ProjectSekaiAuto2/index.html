@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111321">
+  <title>Project Sekai Auto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo">P</div>
+      <h1>Project Sekai Auto</h1>
+      <p>STORY ASSISTANT v1.0</p>
+    </header>
+
+    <section class="panel">
+      <div class="status-row">
+        <span>STATUS</span>
+        <strong id="status">READY</strong>
+      </div>
+
+      <div class="progress-info">
+        <span>PROGRESS</span>
+        <span id="progressText">0 / 100</span>
+      </div>
+
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+
+      <div class="count">
+        <span id="count">0</span>
+        <small>COUNT</small>
+      </div>
+    </section>
+
+    <section class="settings">
+      <h2>SETTINGS</h2>
+
+      <label for="speed">更新間隔</label>
+      <select id="speed">
+        <option value="2000">2.0秒</option>
+        <option value="1000">1.0秒</option>
+        <option value="500" selected>0.5秒</option>
+        <option value="250">0.25秒</option>
+      </select>
+
+      <label for="target">目標回数</label>
+      <input id="target" type="number"
+        min="1" max="9999" value="100">
+    </section>
+
+    <div class="buttons">
+      <button id="start">START</button>
+      <button id="stop" disabled>STOP</button>
+    </div>
+
+    <button id="reset" class="reset">RESET</button>
+
+    <p class="notice">
+      ストーリー送り補助ツール<br>
+      ゲーム内の操作は手動で行ってください。
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
